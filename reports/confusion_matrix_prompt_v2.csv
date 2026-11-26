@@ -1,0 +1,11 @@
+,Account Access,Wi-Fi and Network,Email and Calendar,Learning Platform,Software Installation,Hardware and Devices,Student Portal,Printing Services,Cybersecurity Concern,Classroom Technology
+Account Access,2,0,0,0,0,0,0,0,0,0
+Wi-Fi and Network,1,1,0,0,0,0,0,0,0,0
+Email and Calendar,0,0,2,0,0,0,0,0,0,0
+Learning Platform,0,0,0,2,0,0,0,0,0,0
+Software Installation,0,0,0,0,2,0,0,0,0,0
+Hardware and Devices,0,0,0,0,0,2,0,0,0,0
+Student Portal,0,0,0,0,0,0,2,0,0,0
+Printing Services,0,0,0,0,0,0,0,2,0,0
+Cybersecurity Concern,0,0,1,0,0,0,0,0,1,0
+Classroom Technology,0,0,0,0,0,0,0,0,0,2

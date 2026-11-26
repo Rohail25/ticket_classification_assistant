@@ -1,0 +1,6 @@
+{
+  "keyword_baseline": 0.85,
+  "tfidf_cosine_similarity": 0.8,
+  "prompt_v1_mock_fixture": 0.85,
+  "prompt_v2_mock_fixture": 0.9
+}

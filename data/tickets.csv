@@ -1,0 +1,101 @@
+id,ticket,expected_category,split
+T001,I forgot my university password and cannot sign in to the staff portal.,Account Access,development
+T002,My account was locked after repeated incorrect login attempts.,Account Access,development
+T003,The multi-factor authentication code is not arriving on my phone.,Account Access,development
+T004,I can access email but the main university account rejects my password.,Account Access,development
+T005,The password reset link says it has expired.,Account Access,development
+T006,I changed my phone and can no longer approve the sign-in request.,Account Access,development
+T007,The login page keeps returning an invalid credentials message.,Account Access,development
+T008,My account asks for a verification code but the authenticator app shows none.,Account Access,development
+T009,I cannot sign in because the system says my account is disabled.,Account Access,eval
+T010,The single sign-on page loops back to the login screen.,Account Access,eval
+T011,My laptop disconnects from campus Wi-Fi every few minutes.,Wi-Fi and Network,development
+T012,The university wireless network says unable to obtain an IP address.,Wi-Fi and Network,development
+T013,I cannot connect to the campus VPN from home.,Wi-Fi and Network,development
+T014,The wired network socket in my office has no connection.,Wi-Fi and Network,development
+T015,Campus Wi-Fi connects but internet pages do not load.,Wi-Fi and Network,development
+T016,My phone cannot see the university eduroam network.,Wi-Fi and Network,development
+T017,The VPN client reports a connection timeout.,Wi-Fi and Network,development
+T018,The network is very slow in the library study area.,Wi-Fi and Network,development
+T019,My laptop says authentication failed when joining campus Wi-Fi.,Wi-Fi and Network,eval
+T020,The ethernet connection drops whenever I move the cable.,Wi-Fi and Network,eval
+T021,My university mailbox is not receiving new messages.,Email and Calendar,development
+T022,Outlook keeps asking me to enter my university email password.,Email and Calendar,development
+T023,Calendar invitations are missing from my university account.,Email and Calendar,development
+T024,I cannot send email because the mailbox reports a quota limit.,Email and Calendar,development
+T025,My email on the phone has stopped synchronizing.,Email and Calendar,development
+T026,Messages sent from my university address remain in the outbox.,Email and Calendar,development
+T027,The shared department calendar is not updating.,Email and Calendar,development
+T028,My mailbox search returns no results for recent messages.,Email and Calendar,development
+T029,Email attachments fail to download in the webmail page.,Email and Calendar,eval
+T030,My university email signature disappeared after an update.,Email and Calendar,eval
+T031,The learning platform gives an error when I open my course page.,Learning Platform,development
+T032,My quiz attempt disappeared after I submitted the answers.,Learning Platform,development
+T033,I cannot upload my assignment because the LMS says file type unsupported.,Learning Platform,development
+T034,Lecture recordings are not playing in the course platform.,Learning Platform,development
+T035,The course discussion forum will not accept my reply.,Learning Platform,development
+T036,My submitted assignment is still marked as draft in the LMS.,Learning Platform,development
+T037,The learning platform page freezes when I open the gradebook.,Learning Platform,development
+T038,I cannot see the new course materials uploaded by my lecturer.,Learning Platform,development
+T039,The online quiz timer started before the questions appeared.,Learning Platform,eval
+T040,The LMS reports an error when I try to download lecture notes.,Learning Platform,eval
+T041,The statistics package installation fails at the final step.,Software Installation,development
+T042,I need help activating the university software licence on my laptop.,Software Installation,development
+T043,The approved PDF editor will not launch after its latest update.,Software Installation,development
+T044,The programming IDE installer says administrator permission is required.,Software Installation,development
+T045,My office application reports that the licence cannot be verified.,Software Installation,development
+T046,The campus antivirus update fails to install.,Software Installation,development
+T047,I cannot install the university-provided design software.,Software Installation,development
+T048,The software updater repeatedly downloads the same update.,Software Installation,development
+T049,The application closes immediately after I open it.,Software Installation,eval
+T050,The licence manager says my student licence has expired.,Software Installation,eval
+T051,My laptop keyboard has several keys that no longer respond.,Hardware and Devices,development
+T052,The external monitor is detected but its screen remains black.,Hardware and Devices,development
+T053,My university desktop will not power on.,Hardware and Devices,development
+T054,The USB mouse disconnects repeatedly from my workstation.,Hardware and Devices,development
+T055,My laptop battery is not charging when plugged in.,Hardware and Devices,development
+T056,The office docking station does not recognize my keyboard.,Hardware and Devices,development
+T057,My headset microphone is physically damaged.,Hardware and Devices,development
+T058,The computer fan is making a loud rattling noise.,Hardware and Devices,development
+T059,My webcam is not detected by the computer.,Hardware and Devices,eval
+T060,The monitor flickers when connected to the desktop.,Hardware and Devices,eval
+T061,My registered modules are missing from the student portal.,Student Portal,development
+T062,The portal shows the wrong timetable for my student account.,Student Portal,development
+T063,I cannot download my enrolment confirmation from the portal.,Student Portal,development
+T064,My personal details page displays an outdated phone number.,Student Portal,development
+T065,The registration page gives an error when I select a module.,Student Portal,development
+T066,My examination schedule is not visible in the student portal.,Student Portal,development
+T067,The portal shows an incorrect address in my student record.,Student Portal,development
+T068,I cannot view my fee statement on the student portal.,Student Portal,development
+T069,My course registration status is still shown as pending.,Student Portal,eval
+T070,The student portal page becomes blank after I open results.,Student Portal,eval
+T071,My print job is stuck in the campus printer queue.,Printing Services,development
+T072,The library printer releases blank pages instead of my document.,Printing Services,development
+T073,My printing quota appears to be used up unexpectedly.,Printing Services,development
+T074,The release station does not show the document I sent to print.,Printing Services,development
+T075,I cannot print double-sided from the student computer.,Printing Services,development
+T076,The campus printer says paper jam but no paper is visible.,Printing Services,development
+T077,My document is waiting in the print queue for a long time.,Printing Services,development
+T078,The printer rejects my university card at the release station.,Printing Services,development
+T079,Pages are coming out with missing text from the campus printer.,Printing Services,eval
+T080,The print service says my account has no available credit.,Printing Services,eval
+T081,I received an email asking me to confirm my password through an unfamiliar link.,Cybersecurity Concern,development
+T082,My laptop displayed a ransomware warning after opening an attachment.,Cybersecurity Concern,development
+T083,There are sign-in notifications on my account that I do not recognize.,Cybersecurity Concern,development
+T084,A message pretending to be university IT asks for my bank details.,Cybersecurity Concern,development
+T085,My antivirus detected a suspicious file in a downloaded archive.,Cybersecurity Concern,development
+T086,I think my university account may have been accessed by someone else.,Cybersecurity Concern,development
+T087,I received a fake invoice attachment claiming to be from the university.,Cybersecurity Concern,development
+T088,A pop-up says my computer is infected and asks me to call a number.,Cybersecurity Concern,development
+T089,An unknown app appeared on my laptop after I opened an email attachment.,Cybersecurity Concern,eval
+T090,I clicked a suspicious link and it requested my university login.,Cybersecurity Concern,eval
+T091,The projector in lecture room B12 shows no signal from the podium PC.,Classroom Technology,development
+T092,The classroom microphone is producing loud feedback.,Classroom Technology,development
+T093,The lecture-room display will not mirror the instructor laptop.,Classroom Technology,development
+T094,The podium computer cannot detect the room speakers.,Classroom Technology,development
+T095,The interactive classroom screen is not responding to touch.,Classroom Technology,development
+T096,The document camera in the teaching room shows a black image.,Classroom Technology,development
+T097,The HDMI cable at the lecture podium has no signal.,Classroom Technology,development
+T098,The classroom audio system is too quiet even at full volume.,Classroom Technology,development
+T099,The lecture capture camera is not appearing in the room control panel.,Classroom Technology,eval
+T100,The projector image in the seminar room is badly distorted.,Classroom Technology,eval

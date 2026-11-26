@@ -1,0 +1,52 @@
+[
+  {
+    "name": "Account Access",
+    "meaning": "Login, password, multi-factor authentication, or account-lockout problems",
+    "example": "I am locked out of my university account after several failed password attempts."
+  },
+  {
+    "name": "Wi-Fi and Network",
+    "meaning": "Campus Wi-Fi, wired network, VPN, or connectivity issues",
+    "example": "My laptop connects to campus Wi-Fi but cannot access university websites."
+  },
+  {
+    "name": "Email and Calendar",
+    "meaning": "University email, mailbox, calendar, or synchronization issues",
+    "example": "New university emails are not appearing in my inbox."
+  },
+  {
+    "name": "Learning Platform",
+    "meaning": "LMS/course-page, quiz, submission, or learning-platform problems",
+    "example": "The course page shows an error when I try to upload my assignment."
+  },
+  {
+    "name": "Software Installation",
+    "meaning": "Installing, updating, licensing, or launching desktop software",
+    "example": "The statistics software installation stops before completion."
+  },
+  {
+    "name": "Hardware and Devices",
+    "meaning": "Laptop, monitor, printer, keyboard, or other physical device faults",
+    "example": "My external monitor stays black when connected to my laptop."
+  },
+  {
+    "name": "Student Portal",
+    "meaning": "Student records, registration, timetable, or portal-page issues",
+    "example": "My registered modules are missing from the student portal."
+  },
+  {
+    "name": "Printing Services",
+    "meaning": "Print queue, release station, quota, or campus printer jobs",
+    "example": "My document remains in the campus printer queue."
+  },
+  {
+    "name": "Cybersecurity Concern",
+    "meaning": "Suspected phishing, malware, suspicious access, or security incidents",
+    "example": "I received a suspicious email asking me to verify my university password."
+  },
+  {
+    "name": "Classroom Technology",
+    "meaning": "Lecture-room projector, display, microphone, or podium equipment",
+    "example": "The lecture-room projector does not display the instructor's laptop."
+  }
+]
